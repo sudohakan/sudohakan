@@ -36,8 +36,8 @@
 
 <p>
 <a href="https://github.com/sudohakan/Hakan-Authenticator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-universoft-authenticator-dark.svg"><img alt="Universoft Authenticator" src="assets/card-universoft-authenticator-light.svg" width="32%"></picture></a>
-<a href="https://github.com/sudohakan/trklavye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-turkce-q-klavye-dark.svg"><img alt="Türkçe Q Klavye" src="assets/card-turkce-q-klavye-light.svg" width="32%"></picture></a>
-<a href="https://github.com/sudohakan/tvekran"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tv-ekran-dark.svg"><img alt="TV Ekran" src="assets/card-tv-ekran-light.svg" width="32%"></picture></a>
+<a href="https://github.com/sudohakan/Turkish-Q-Keyboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-turkish-q-keyboard-dark.svg"><img alt="Turkish Q Keyboard" src="assets/card-turkish-q-keyboard-light.svg" width="32%"></picture></a>
+<a href="https://github.com/sudohakan/TV-Screen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tv-screen-dark.svg"><img alt="TV Screen" src="assets/card-tv-screen-light.svg" width="32%"></picture></a>
 </p>
 
 <br>

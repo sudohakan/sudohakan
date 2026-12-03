@@ -229,9 +229,9 @@ OPEN_SOURCE = [
      "An MCP server that gives AI assistants direct access to Infoset support tickets, contacts and companies."),
     ("Universoft Authenticator", "universoft-authenticator.png", "Universoft-Authenticator",
      "An Android two-factor authenticator that never goes online: no network permission, Keystore-sealed vault, biometric lock."),
-    ("Türkçe Q Klavye", "trklavye.png", "trklavye",
+    ("Turkish Q Keyboard", "trklavye.png", "Turkish-Q-Keyboard",
      "A Turkish Q keyboard for Android TV boxes that have no keyboard layout setting."),
-    ("TV Ekran", "tvekran.png", "tvekran",
+    ("TV Screen", "tvekran.png", "TV-Screen",
      "Shows an Android TV box's screen on the local network without a consent prompt."),
 ]
 STACK = [
