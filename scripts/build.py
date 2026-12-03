@@ -87,12 +87,10 @@ def style(t: dict, chars: str, extra: str = "") -> str:
 .s{{font-family:G,system-ui,-apple-system,'Segoe UI',sans-serif}}
 .m{{font-family:GM,ui-monospace,'SFMono-Regular',Consolas,monospace}}
 .tx{{fill:{t['text']}}} .mu{{fill:{t['muted']}}} .ac{{fill:{t['accent']}}}
-.in{{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}}
-@keyframes up{{from{{opacity:0;transform:translateY(14px)}}to{{opacity:1;transform:none}}}}
 @keyframes drift{{0%,100%{{transform:translate(0,0)}}50%{{transform:translate(-40px,18px)}}}}
 .drift{{animation:drift 14s ease-in-out infinite}}
 {extra}
-@media (prefers-reduced-motion:reduce){{.in,.drift{{animation:none;opacity:1}}}}
+@media (prefers-reduced-motion:reduce){{.drift{{animation:none}}}}
 </style>"""
 
 
@@ -145,11 +143,11 @@ def hero(t: dict) -> str:
                    "At Universoft, the company I founded, I build software products, AI solutions and games.", 21, 820, 3)
     tag_svg = "".join(f'<tspan x="600" dy="{0 if i == 0 else 32}">{esc(l)}</tspan>' for i, l in enumerate(tagline))
     body = f"""{backdrop(t, w, h)}
-<g class="in" style="animation-delay:.05s">{mark(t, 568, 44, 64)}</g>
-<text x="600" y="146" text-anchor="middle" class="m ac in" style="animation-delay:.15s" font-size="16" letter-spacing="4">HAKAN TOPÇU</text>
-<text x="600" y="226" text-anchor="middle" class="s tx in" style="animation-delay:.25s" font-size="74" font-weight="650" letter-spacing="-2.5">Need a <tspan fill="url(#grad)">solution?</tspan></text>
-<text x="600" y="282" text-anchor="middle" class="s mu in" style="animation-delay:.35s" font-size="21">{tag_svg}</text>
-<g class="in" style="animation-delay:.5s">{chip_svg}</g>"""
+<g>{mark(t, 568, 44, 64)}</g>
+<text x="600" y="146" text-anchor="middle" class="m ac" font-size="16" letter-spacing="4">HAKAN TOPÇU</text>
+<text x="600" y="226" text-anchor="middle" class="s tx" font-size="74" font-weight="650" letter-spacing="-2.5">Need a <tspan fill="url(#grad)">solution?</tspan></text>
+<text x="600" y="282" text-anchor="middle" class="s mu" font-size="21">{tag_svg}</text>
+<g>{chip_svg}</g>"""
     return svg(w, h, body, t, "Hakan Topçu: Need a solution?")
 
 

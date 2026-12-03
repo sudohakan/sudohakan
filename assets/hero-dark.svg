@@ -4,12 +4,10 @@
 .s{font-family:G,system-ui,-apple-system,'Segoe UI',sans-serif}
 .m{font-family:GM,ui-monospace,'SFMono-Regular',Consolas,monospace}
 .tx{fill:#eaf2f5} .mu{fill:#a9b6be} .ac{fill:#22d3ee}
-.in{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,18px)}}
 .drift{animation:drift 14s ease-in-out infinite}
 
-@media (prefers-reduced-motion:reduce){.in,.drift{animation:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.drift{animation:none}}
 </style><defs>
 <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
 <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#0ea5e9"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
@@ -22,11 +20,11 @@
 <g class="drift"><ellipse cx="600.0" cy="192.0" rx="504.0" ry="360.0" fill="url(#ga)"/></g>
 <ellipse cx="936.0" cy="374.40000000000003" rx="384.0" ry="288.0" fill="url(#gb)"/></g>
 <rect x=".5" y=".5" width="1199" height="479" rx="23.5" fill="none" stroke="#22303a"/>
-<g class="in" style="animation-delay:.05s"><g transform="translate(568 44) scale(1.0)"><rect width="64" height="64" rx="16" fill="#0b0b13"/>
+<g><g transform="translate(568 44) scale(1.0)"><rect width="64" height="64" rx="16" fill="#0b0b13"/>
 <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2"/>
 <g fill="#fff"><rect x="13" y="16" width="7" height="32" rx="2"/><rect x="33" y="16" width="7" height="32" rx="2"/><rect x="13" y="28.5" width="27" height="7" rx="2"/></g>
 <rect x="44" y="41" width="9" height="7" rx="1.5" fill="#22d3ee"/></g></g>
-<text x="600" y="146" text-anchor="middle" class="m ac in" style="animation-delay:.15s" font-size="16" letter-spacing="4">HAKAN TOPÇU</text>
-<text x="600" y="226" text-anchor="middle" class="s tx in" style="animation-delay:.25s" font-size="74" font-weight="650" letter-spacing="-2.5">Need a <tspan fill="url(#grad)">solution?</tspan></text>
-<text x="600" y="282" text-anchor="middle" class="s mu in" style="animation-delay:.35s" font-size="21"><tspan x="600" dy="0">For more than ten years I have kept the software behind companies’ daily work</tspan><tspan x="600" dy="32">running smoothly. At Universoft, the company I founded, I build software</tspan><tspan x="600" dy="32">products, AI solutions and games.</tspan></text>
-<g class="in" style="animation-delay:.5s"><rect x="144.2" y="392" width="258.2" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="273.3" y="419" text-anchor="middle" class="m mu" font-size="17">Founder of Universoft</text><rect x="416.4" y="392" width="227.6" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="530.2" y="419" text-anchor="middle" class="m mu" font-size="17">Software developer</text><rect x="658.0" y="392" width="197.0" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="756.5" y="419" text-anchor="middle" class="m mu" font-size="17">AI agents &amp; MCP</text><rect x="869.0" y="392" width="186.8" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="962.4" y="419" text-anchor="middle" class="m mu" font-size="17">Game developer</text></g></svg>
+<text x="600" y="146" text-anchor="middle" class="m ac" font-size="16" letter-spacing="4">HAKAN TOPÇU</text>
+<text x="600" y="226" text-anchor="middle" class="s tx" font-size="74" font-weight="650" letter-spacing="-2.5">Need a <tspan fill="url(#grad)">solution?</tspan></text>
+<text x="600" y="282" text-anchor="middle" class="s mu" font-size="21"><tspan x="600" dy="0">For more than ten years I have kept the software behind companies’ daily work</tspan><tspan x="600" dy="32">running smoothly. At Universoft, the company I founded, I build software</tspan><tspan x="600" dy="32">products, AI solutions and games.</tspan></text>
+<g><rect x="144.2" y="392" width="258.2" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="273.3" y="419" text-anchor="middle" class="m mu" font-size="17">Founder of Universoft</text><rect x="416.4" y="392" width="227.6" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="530.2" y="419" text-anchor="middle" class="m mu" font-size="17">Software developer</text><rect x="658.0" y="392" width="197.0" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="756.5" y="419" text-anchor="middle" class="m mu" font-size="17">AI agents &amp; MCP</text><rect x="869.0" y="392" width="186.8" height="42" rx="21" fill="#0c1216" fill-opacity=".85" stroke="#22303a"/><text x="962.4" y="419" text-anchor="middle" class="m mu" font-size="17">Game developer</text></g></svg>
